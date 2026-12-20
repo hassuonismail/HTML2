@@ -1,0 +1,253 @@
+body{
+	padding:0;
+	margin:0;
+}
+.navigation_bar{
+	background-color:antiquewhite;
+	padding:1rem;
+    	justify-content: space-around;
+	display:flex;
+}
+
+.navigation_bar a{
+    	text-decoration: none;
+    	font-weight: bold;
+    	color:rgb(203, 123, 17);
+	font-size:1.1rem;
+	
+}
+
+/*Navigation Bar*/
+
+
+ul{
+	display:flex;
+	color:white;
+	text-style:none;
+	gap:1rem;
+}
+
+ul li{
+	
+	list-style-type:none;
+}
+
+
+/*Ul Li A*/
+
+
+img{
+	width:100px;
+}
+
+
+.branchesButton{
+	background-color:rgb(98,70,52);
+	border:none;
+	border-radius:1rem;
+	color:white;
+	transition:0.3s;
+}
+
+.branchesButton:hover{
+	background-color:#B87A3D;
+	cursor:pointer;
+}
+
+.FristSection{
+	background-color:antiquewhite;
+	margin:2rem;
+	dispaly:flex;
+	border-radius:5rem;
+}
+
+.continer{
+	display:flex;
+	justify-content: space-around;
+	align-items:center ;
+	
+}
+
+.about-box img{
+	width:12rem;
+	
+}
+
+.about-info{
+	width:50%;
+	
+}
+
+.about-info h1{
+	color:#3B2820;
+}
+
+.about-info p{
+	color:#2F2A28;
+}
+
+.SeeMoreButton{
+	
+	background-color:rgb(98,70,52);
+	border:none;
+	border-radius:1rem;
+	color:white;
+	transition:0.3s;
+	padding:1rem;
+	margin-bottom:0.5rem;
+}
+
+.SeeMoreButton:hover{
+	background-color:#B87A3D;
+	cursor:pointer;
+}
+
+.SecondSection {
+    	width: 100%;
+   	
+  	background-image:linear-gradient(rgba(0,0,0,0.55) , rgba(0,0,0,0.55) ) , url("Designer (1).png");
+	background-size: cover;
+   	background-position: center;
+   	background-repeat: no-repeat;
+	text-align:center;
+	color:white;
+	
+	
+}
+
+.SecondSection p{
+	width:55%;
+	margin:0 auto;
+	font-size:1.2rempx;
+	
+footer{
+	background-color:#3a2821;
+	justify-content: space-around;
+	
+}
+
+.footerContiner{
+	display:flex;
+	justify-content: space-around;
+}
+
+.FirstDiv{
+	padding:2rem;
+	text-align:center;
+	width:13rem;
+	align-items:center;
+}
+
+.FirstDiv h3{
+	color:#F7EFE8;
+}
+
+.FirstDiv h4{
+	color:#d8c8bc;
+}
+
+
+.ButtonInputDiv{
+	display:flex;
+}
+
+
+.ButtonInputDiv button {
+	padding:0.6rem;
+	background-color:#b87a3d;
+	border:none;
+	border-raduis: 0.3rem ;
+}
+
+
+.ButtonInputDiv input{
+	border:none;
+	outline:none;
+}
+
+.footerContiner h3{
+	color:#F7EFE8;
+}
+
+.SecondDiv{
+	text-align:center;
+	align-items:center;
+}
+
+.SecondDiv h4{
+	color:#d8c8bc;
+}
+
+.SecondDiv h4:hover{
+	color:#B87A3D;
+	cursor:pointer;
+}
+
+.ThirdDiv{
+	text-align:center;
+	align-items:center;
+}
+
+.ThirdDiv img{
+	width:8rem;
+	height:6rem;
+}
+
+.ThirdDiv h4{
+	color:#d8c8bc;
+	cursor:pointer;
+}
+
+.ThirdDiv h4:hover{
+	color:#B87A3D;
+	cursor:pointer;
+}
+
+hr{
+	widht:10%;
+	opacity:1;
+} 
+
+.ThirdDiv img {
+	width: 8rem;
+	height: 6rem;
+	object-fit: contain;
+}
+
+hr {
+	width: 10%;
+	border: 1px solid #d8c8bc;
+	opacity: 0.5;
+	margin: 0.5rem auto;
+}
+
+
+.ThirdDiv img{
+	width:8rem;
+	height:6rem;
+}
+
+.ThirdDiv h4{
+	color:#d8c8bc;
+	cursor:pointer;
+}
+
+.ThirdDiv h4:hover{
+	color:#B87A3D;
+	cursor:pointer;
+}
+
+hr {
+	border: none;
+	height: 2px;
+	width: 3rem;
+	background-color: #b87a3d;
+	margin: 0.75rem auto;
+	border-radius: 2px;
+}
+
+.EndFooter{
+	text-align:center;
+	font-size:0.1rem;
+	color:white;
+}

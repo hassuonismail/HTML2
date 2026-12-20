@@ -1,0 +1,356 @@
+body {
+    padding: 0;
+    margin: 0;
+}
+
+.navigation_bar {
+    background-color: antiquewhite;
+    padding: 2rem 0;
+    justify-content: space-around;
+    display: flex;
+}
+
+.navigation_bar a {
+    text-decoration: none;
+    font-weight: bold;
+    color: rgb(203, 123, 17);
+    font-size: 1.1rem;
+}
+
+ul {
+    display: flex;
+    color: white;
+    list-style: none;
+    gap: 1rem;
+}
+
+ul li {
+    list-style-type: none;
+}
+
+img {
+    width: 100px;
+}
+
+.branchesButton {
+    background-color: rgb(98, 70, 52);
+    border: none;
+    border-radius: 1rem;
+    color: white;
+    transition: 0.3s;
+}
+
+.branchesButton:hover {
+    background-color: #B87A3D;
+    cursor: pointer;
+}
+
+.FristSection {
+    background-color: antiquewhite;
+    width: 85%;
+    max-width: 1200px;
+    margin: 3rem auto;
+    padding: 3rem 2rem;
+    display: flex;
+    border-radius: 3rem;
+    box-sizing: border-box;
+}
+
+.continer {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+}
+
+.about-box img {
+    width: 14rem;
+}
+
+.about-info {
+    width: 55%;
+}
+
+.about-info h1 {
+    color: #3B2820;
+}
+
+.about-info p {
+    color: #2F2A28;
+    line-height: 1.6;
+}
+
+.SeeMoreButton {
+    background-color: rgb(98, 70, 52);
+    border: none;
+    border-radius: 1rem;
+    color: white;
+    transition: 0.3s;
+    padding: 1rem 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.SeeMoreButton:hover {
+    background-color: #B87A3D;
+    cursor: pointer;
+}
+
+.SecondSection {
+    width: 100%;
+    min-height: 60vh;
+    padding: 5rem 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url("Designer (1).png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    text-align: center;
+    color: white;
+    box-sizing: border-box;
+}
+
+.SecondSection p {
+    width: 65%;
+    max-width: 800px;
+    margin: 1rem auto;
+    font-size: 1.2rem;
+    line-height: 1.6;
+}
+
+footer {
+    background-color: #3a2821;
+    padding: 3rem 2rem 1.5rem 2rem;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.footerContiner {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    max-width: 1200px;
+    margin: 0 auto 2rem auto;
+    gap: 2rem;
+}
+
+.FirstDiv,
+.SecondDiv,
+.ThirdDiv {
+    flex: 1;
+    text-align: center;
+    padding: 1rem;
+}
+
+.FirstDiv h3,
+.footerContiner h3 {
+    color: #F7EFE8;
+    margin-bottom: 1rem;
+}
+
+.FirstDiv h4,
+.SecondDiv h4,
+.ThirdDiv h4 {
+    color: #d8c8bc;
+    margin: 0.6rem 0;
+}
+
+.ButtonInputDiv {
+    display: flex;
+    justify-content: center;
+    margin-top: 1rem;
+}
+
+.ButtonInputDiv input {
+    border: none;
+    outline: none;
+    padding: 0.6rem;
+    border-radius:0 0.4rem 0.4rem 0 ;
+}
+
+.ButtonInputDiv button {
+    padding: 0.6rem 1rem;
+    background-color: #b87a3d;
+    color: white;
+    border: none;
+    border-radius: 0.4rem 0  0 0.4rem;
+    cursor: pointer;
+}
+
+.SecondDiv h4:hover,
+.ThirdDiv h4:hover {
+    color: #B87A3D;
+    cursor: pointer;
+}
+
+.ThirdDiv img {
+    width: 8rem;
+    height: 6rem;
+    object-fit: cover;
+    margin-bottom: 0.5rem;
+}
+
+hr {
+    width: 85%;
+    max-width: 1200px;
+    border: 0;
+    border-top: 1px solid rgba(216, 200, 188, 0.3);
+    margin: 1.5rem auto;
+}
+
+.EndFooter {
+    text-align: center;
+    color: white;
+    font-size: 0.85rem;
+}
+
+.EndFooter span {
+    color: #B87A3D;
+}
+
+
+
+
+.ContantSection{
+	margin:2rem auto;
+	padding:1rem;
+	background-color:antiquewhite;
+	border-radius:1.2rem;
+	width:70%;
+	text-align:center;
+	
+}
+
+.INPUT{
+	display:flex;
+	flex-direction:column;
+	gap:1rem;
+	text-align:center;
+	
+}
+
+.INPUT input{
+	border:none;
+	outline: none;
+	padding:0.7rem;
+}
+
+.Message{
+	padding:3rem 0.75rem ;
+}
+.INPUT input.Message{
+	padding:3rem 0.7rem;
+}
+
+.INPUT h2{
+	color: #3B2820;
+}
+
+
+.LastButton{
+	padding: 0.6rem 1rem;
+    	background-color: #b87a3d;
+    	color: white;
+    	border: none;
+    	border-radius:;
+    	cursor: pointer;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+}@media (max-width: 768px) {
+    .navigation_bar {
+        
+        gap: 1rem;
+        padding: 1.5rem 1rem;
+    }
+
+    ul {
+        
+        align-items: center;
+        gap: 1rem;
+    }
+
+    ul li{
+	font-size:0.5rem;
+    }
+	
+
+    .FristSection {
+        width: 92%;
+        margin: 1.5rem auto;
+        padding: 2rem 1.2rem;
+        border-radius: 2rem;
+    }
+
+    .continer {
+        flex-direction: column;
+        text-align: center;
+        gap: 1.5rem;
+    }
+
+    .about-box img {
+        width: 11rem;
+    }
+
+    .about-info {
+        width: 100%;
+    }
+
+    .SecondSection {
+        min-height: 50vh;
+        padding: 3rem 1rem;
+    }
+
+    .SecondSection p {
+        width: 92%;
+        font-size: 1rem;
+    }
+
+    .ContantSection {
+        width: 92%;
+        padding: 1.2rem;
+    }
+
+    footer {
+        padding: 2rem 1rem 1rem 1rem;
+    }
+
+    .footerContiner {
+        flex-direction: column;
+        align-items: center;
+        gap: 1.5rem;
+    }
+
+    .FirstDiv,
+    .SecondDiv,
+    .ThirdDiv {
+        width: 100%;
+        padding: 0.5rem;
+    }
+
+    .ButtonInputDiv {
+        width: 100%;
+    }
+
+    .ButtonInputDiv input {
+        width: 65%;
+    }
+
+    hr {
+        width: 92%;
+    }
+}
